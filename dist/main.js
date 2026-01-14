@@ -1,0 +1,1 @@
+(()=>{"use strict";!function(){console.log("=== ES5 con un Bug ===");for(var o=0;o<=3;o++)setTimeout(function(){console.log("Pedido "+o+" procesado.")},100)}(),function(){const o=[1,2,3];for(let e=0;e<o.length;e++)setTimeout(()=>{console.log(`Pedido ${o[e]} procesado con éxito.`)},100)}()})();

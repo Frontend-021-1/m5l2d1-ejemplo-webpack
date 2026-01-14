@@ -1,0 +1,18 @@
+{
+  "name": "l2d1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "webpack"
+  },
+  "keywords": [],
+  "author": "Ivan Verdugo <ivan270@gmail.com>",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "webpack": "^5.104.1",
+    "webpack-cli": "^6.0.1"
+  }
+}
